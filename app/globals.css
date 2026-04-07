@@ -3,25 +3,54 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --blanc: #ffffff;
+  --neige: #f9f9f7;
+  --pierre: #f0ede8;
+  --pierre-dark: #e2ddd6;
+  --ardoise: #2c2e2b;
+  --ardoise-mid: #3d403c;
+  --ardoise-soft: #555855;
+  --muted: #8a8d89;
+  --vert: #2d5a35;
+  --vert-alpin: #3a7245;
+  --vert-clair: #4e9660;
+  --vert-pale: #e6f0e8;
+  --vert-accent: #6ab87a;
+  --mousse: #8faf74;
+  --mousse-pale: #eff4e8;
+  --or-alpin: #b89a4a;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-jakarta), sans-serif;
+  background: var(--neige);
+  color: var(--ardoise);
+  font-size: 16px;
+  line-height: 1.75;
 }
 
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .heading-1 {
+    font-size: clamp(3.2rem, 7vw, 6rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.05;
+  }
+
+  .heading-2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.15;
+  }
+
+  .overline-tag {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-weight: 600;
   }
 }
